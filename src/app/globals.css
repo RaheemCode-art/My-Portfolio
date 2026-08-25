@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #080812;
+  --color-foreground: #f8fafc;
+  --color-primary: #818cf8;
+  --color-primary-hover: #6366f1;
+  --color-surface: #11111f;
+  --color-surface-border: #1e1e2f;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-primary);
+    color: #ffffff;
+  }
+}
